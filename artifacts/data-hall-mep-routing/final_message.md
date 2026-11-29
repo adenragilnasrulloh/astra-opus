@@ -1,0 +1,7 @@
+I have successfully completed the MEP coordination and IFC4 modelling task for data hall `dc_model hall_seed000_d000`.
+
+### Summary of Deliverables
+1. **`output/solution.py`**: A self-contained Python script that builds the architectural coordination background, structural elements (slab, access floor, 600×600 columns running full clear height), equipment (110 server racks, row CRAHs, perimeter CRAHs, 6 PDUs), containment roofs, sprinkler grid (63 heads), supports/hangers, service drops, and coordinated overhead/under-floor MEP services (telecom cable tray, power busway, chilled-water piping) in IFC4.
+2. **`output/model.ifc`**: The generated IFC4 model, fully compliant with spatial structure, correct element classes (`IfcFurniture`/`USERDEFINED`/`"Rack"`), millimetre project units with placement translations in metres, 2D profile points, required `Pset_DCM_*` property sets, and validated successfully with `express_rules=True` (**0 errors**).
+3. **`output/reconciliation.json`**: Diagnostic drawing-note reconciliation log detailing achieved clearances, service lengths, and code compliance notes (headroom, sprinkler deflector clear zones, tray/busway separation, and under-floor chilled-water routing avoiding PDU dedicated spaces).
+4. **`PROGRESS.md`**: Updated task progress log.
